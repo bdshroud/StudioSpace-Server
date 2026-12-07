@@ -1,12 +1,13 @@
 {
-  "name": "b-14-a-08",
+  "name": "studiospace-server",
   "version": "1.0.0",
-  "description": "",
+  "description": "Backend API server for StudioSpace",
   "main": "index.js",
   "scripts": {
     "dev": "node --watch index.js",
     "start": "node index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "seed": "node seed.js",
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [],
   "type": "module",
